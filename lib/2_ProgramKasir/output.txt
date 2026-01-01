@@ -1,0 +1,207 @@
+====================================
+      KASIR TOKO KELONTONG CLI      
+====================================
+Tanggal : 15-07-2025
+Nama Kasir: Farid
+
+[ MENU UTAMA ]
+1. Lihat Daftar Produk
+2. Mulai Transaksi
+3. Lihat Riwayat Transaksi
+4. Keluar
+
+>> Pilih menu: 2
+
+====================================
+         TRANSAKSI BARU            
+====================================
+Masukkan ID produk (atau ketik 'selesai'): 002
+Nama Produk : Milo Sachet
+Harga       : Rp2.500
+Jumlah      : 3
+
+Masukkan ID produk (atau ketik 'selesai'): 004
+Nama Produk : Aqua Botol 600ml
+Harga       : Rp4.000
+Jumlah      : 2
+
+Masukkan ID produk (atau ketik 'selesai'): selesai
+
+----------- RINCIAN BELANJA ----------
+1. Milo Sachet       x3  = Rp7.500
+2. Aqua Botol 600ml  x2  = Rp8.000
+--------------------------------------
+TOTAL                         = Rp15.500
+
+Masukkan pembayaran: Rp20.000
+Kembalian: Rp4.500
+
+>> Transaksi berhasil disimpan.
+>> Cetak struk? (y/n): y
+
+====================================
+        TOKO KELONTONG CLI          
+====================================
+Tanggal    : 15-07-2025
+Kasir      : Farid
+------------------------------------
+1. Milo Sachet       x3  = Rp7.500
+2. Aqua Botol 600ml  x2  = Rp8.000
+------------------------------------
+TOTAL                : Rp15.500
+Bayar                : Rp20.000
+Kembalian            : Rp4.500
+====================================
+     Terima Kasih & Selamat Belanja
+====================================
+
+
+
+
+
+
+====================================
+       RIWAYAT TRANSAKSI HARIAN     
+====================================
+Tanggal : 15-07-2025
+Total Transaksi : 3
+Total Pendapatan: Rp65.000
+
+------------------------------------
+ID      : TX20250715-001
+Waktu   : 09:15
+Kasir   : Farid
+Items   :
+  - Kopi ABC Sachet x2   = Rp4.000
+  - Teh Kotak        x1  = Rp3.500
+Total   : Rp7.500
+------------------------------------
+ID      : TX20250715-002
+Waktu   : 11:30
+Kasir   : Dinda
+Items   :
+  - Indomie Goreng   x5  = Rp15.000
+  - Aqua Botol 600ml x2  = Rp8.000
+Total   : Rp23.000
+------------------------------------
+ID      : TX20250715-003
+Waktu   : 14:20
+Kasir   : Farid
+Items   :
+  - Milo Sachet      x3  = Rp7.500
+  - Aqua Botol 600ml x2  = Rp8.000
+Total   : Rp15.500
+------------------------------------
+
+>> Tekan enter untuk kembali ke menu admin.
+
+
+
+
+
+
+
+====================================
+        RIWAYAT TRANSAKSI           
+====================================
+Tanggal     : 26-07-2025
+Total Transaksi : 4
+Total Pendapatan: Rp89.000
+
+------------------------------------
+ID Transaksi : TX-001
+Waktu        : 08:43
+Kasir        : Farid
+Daftar Belanja:
+  - Kopi ABC Sachet  x2  = Rp4.000
+  - Roti Tawar       x1  = Rp7.000
+Total         : Rp11.000
+
+------------------------------------
+ID Transaksi : TX-002
+Waktu        : 09:57
+Kasir        : Dinda
+Daftar Belanja:
+  - Indomie Goreng   x5  = Rp15.000
+  - Aqua Botol 600ml x3  = Rp12.000
+Total         : Rp27.000
+
+------------------------------------
+ID Transaksi : TX-003
+Waktu        : 11:20
+Kasir        : Farid
+Daftar Belanja:
+  - Milo Sachet      x3  = Rp7.500
+  - Aqua Botol 600ml x2  = Rp8.000
+Total         : Rp15.500
+
+------------------------------------
+ID Transaksi : TX-004
+Waktu        : 13:05
+Kasir        : Ujang
+Daftar Belanja:
+  - Teh Kotak        x2  = Rp7
+
+
+
+
+
+====================================
+        DASHBOARD ADMIN
+====================================
+Tanggal : 26-07-2025
+Login sebagai: ADMIN (Budi)
+
+[ MENU ADMIN ]
+1. Lihat Daftar Produk
+2. Tambah Produk
+3. Edit Produk
+4. Hapus Produk
+5. Lihat Riwayat Transaksi
+6. Tambah Akun Kasir
+7. Lihat Daftar Kasir
+8. Hapus Akun Kasir
+9. Logout
+
+>> Pilih menu:
+
+
+
+
+
+
+
+
+====================================
+         TAMBAH AKUN KASIR
+====================================
+Masukkan nama kasir  : Farid
+Masukkan username     : farid_kasir
+Masukkan password     : *****
+
+>> Akun kasir berhasil ditambahkan.
+
+
+
+
+
+
+====================================
+         DAFTAR KASIR
+====================================
+1. Farid        | Username: farid_kasir
+2. Asep         | Username: asep.shift1
+3. Nani         | Username: nani.sore
+
+Total Kasir: 3
+
+
+
+
+
+
+
+Masukkan username kasir yang ingin dihapus: asep.shift1
+
+>> Akun kasir berhasil dihapus.
+
